@@ -26,6 +26,11 @@
   this would require that all elements by transfered over each time which wouldnt make sense $O(N)$ upon each
   append of an element!
   
+  - feature. automated resizing
+    - when elements reach $100%$ capacity of underlying static array -> double the vectors capacity.
+    - when the elements drop to $25%$ capacity of underlting static array -> halve the vector capacity.
+
+  
   - rather, within the `vector` struct object, it stores within it the 
   1. pointer to data
   2. size (whats used)
